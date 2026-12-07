@@ -1,0 +1,16 @@
+[package]
+name = "loop-resample"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+description = "Offline interleaved PCM resampling with loop-aware filtering"
+authors = ["Peakoshi"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/peakoshi/loop-resample"
+readme = "README.md"
+keywords = ["audio", "pcm", "resampling", "loop", "sinc"]
+categories = ["multimedia::audio", "no-std"]
+include = ["/src/**", "/tests/**", "/examples/**", "/README.md", "/LICENSE-*"]
+
+[dependencies]
+libm = "0.2.16"
