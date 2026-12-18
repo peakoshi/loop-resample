@@ -35,7 +35,8 @@ impl Kernel {
         let distance = f64::from(self.first_offset() + tap as i32) - fraction;
         let scaled = self.bandwidth * distance;
         let window_position = scaled / ZERO_CROSSINGS;
-        if window_position.abs() >= 1.0 {
+        // `f64::abs` is not available in `core` at the declared minimum Rust version.
+        if libm::fabs(window_position) >= 1.0 {
             return 0.0;
         }
         let angle = PI * scaled;
