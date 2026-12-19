@@ -1,6 +1,6 @@
 [package]
 name = "loop-resample"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.81"
 description = "Offline interleaved PCM resampling with loop-aware filtering"
