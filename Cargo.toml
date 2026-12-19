@@ -10,7 +10,7 @@ repository = "https://github.com/peakoshi/loop-resample"
 readme = "README.md"
 keywords = ["audio", "pcm", "resampling", "loop", "sinc"]
 categories = ["multimedia::audio", "no-std"]
-include = ["/src/**", "/tests/**", "/examples/**", "/README.md", "/LICENSE-*"]
+include = ["/src/**", "/tests/**", "/examples/**", "/README.md", "/CHANGELOG.md", "/LICENSE-*"]
 
 [dependencies]
 libm = "0.2.16"

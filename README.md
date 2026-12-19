@@ -14,6 +14,8 @@ Resample short, interleaved `f32` PCM clips while wrapping windowed-sinc filter 
 
 ## Hear the loop seam
 
+Run the example from the root of a clone. The second command also writes WAV files.
+
 ```sh
 cargo run --example seamless_loop
 cargo run --example seamless_loop -- --wav
